@@ -12,6 +12,6 @@ Jian Sun
 Conference：CVPR2016  
 难样本挖掘提高，提高难样本过网络权重的次数来改善效果。   
 
-## Deformable Convolutional Networks  
+#### Deformable Convolutional Networks  
 How to model一些几何的变换，包括尺度，位姿、角度以及part deformation
 
