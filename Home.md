@@ -18,8 +18,21 @@ ShaoqingRen
 #### DL领域  
 Hinton 的两个大弟子 Alex Krizhevsky、Ilya Sutskever 
 
+#### R-CNN
+Rich feature hierarchies for accurate object detection and semantic segmentation
+insights：
+1）Apply CNN features to regions for localization and segmentation
+2) When labeled training data is scarce, supervised pre-training + domain-specificfine-tuning... 
+CVPR2014
+
+#### Fast-CNN
+
+#### Faster-CNN
+
 #### SPP-Net
 Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition  
+ECCV, 2014.
+
 
 #### OHEM: Training Region-based Object Detectors with Online Hard Example Mining
 Conference：CVPR2016  
