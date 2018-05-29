@@ -4,7 +4,8 @@ Welcome to the Study-of-Object-Detection-and-Tracking wiki!
 [目标检测识别合集](https://blog.csdn.net/zhang11wu4/article/details/53967688)
 
 ### 知名方法
-【目标识别】深度学习进行目标识别的资源列表包括
+【目标识别】深度学习进行目标识别的资源列表包括:
+    
 RNN、MultiBox、SPP-Net、DeepID-Net、Fast R-CNN、DeepBox、MR-CNN、Faster R-CNN、YOLO、DenseBox、SSD、Inside-Outside Net、G-CNN等。  
 
 ### CV领域的知名作者
@@ -19,14 +20,16 @@ ShaoqingRen
 Hinton 的两个大弟子 Alex Krizhevsky、Ilya Sutskever 
 
 #### R-CNN
-Rich feature hierarchies for accurate object detection and semantic segmentation
+Rich feature hierarchies for accurate object detection and semantic segmentation  
+Ross Girshick  
 insights：
 1）Apply CNN features to regions for localization and segmentation
 2) When labeled training data is scarce, supervised pre-training + domain-specificfine-tuning... 
 CVPR2014
 
 #### Fast-CNN
-
+Ross Girshick
+ 
 #### Faster-CNN
 
 #### SPP-Net
