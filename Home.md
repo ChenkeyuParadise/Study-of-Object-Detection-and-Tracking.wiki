@@ -5,12 +5,17 @@ Welcome to the Study-of-Object-Detection-and-Tracking wiki!
 
 ### 知名方法
 【目标识别】深度学习进行目标识别的资源列表包括
-RNN、MultiBox、SPP-Net、DeepID-Net、Fast R-CNN、DeepBox、MR-CNN、Faster R-CNN、YOLO、DenseBox、SSD、Inside-Outside Net、G-CNN等。
+RNN、MultiBox、SPP-Net、DeepID-Net、Fast R-CNN、DeepBox、MR-CNN、Faster R-CNN、YOLO、DenseBox、SSD、Inside-Outside Net、G-CNN等。  
+SPP-Net
+Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition  
+
+
 ### CV领域的知名作者
 Jifeng Dai    
 Kaiming He  
 Jian Sun  
-
+Ross Girshick
+RBG(,Facebook)
 #### OHEM: Training Region-based Object Detectors with Online Hard Example Mining
 Conference：CVPR2016  
 难样本挖掘提高，提高难样本过网络权重的次数来改善效果。   
