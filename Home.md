@@ -15,6 +15,9 @@ Ross Girshick
 RBG(,Facebook) 
 ShaoqingRen  
 
+#### DL领域  
+Hinton 的两个大弟子 Alex Krizhevsky、Ilya Sutskever 
+
 #### SPP-Net
 Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition  
 
