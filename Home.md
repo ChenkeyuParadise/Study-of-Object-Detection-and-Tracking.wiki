@@ -1,4 +1,4 @@
-Welcome to the Study-of-Object-Detection-and-Tracking wiki!
+<img src="http://pic15.photophoto.cn/20100615/0006019058815826_b.jpg"  height="330" width="495">
 
 ### 相关文档
 [目标检测识别合集](https://blog.csdn.net/zhang11wu4/article/details/53967688)
@@ -18,6 +18,10 @@ ShaoqingRen
 
 #### DL领域  
 Hinton 的两个大弟子 Alex Krizhevsky、Ilya Sutskever 
+
+对比
+
+<img src="https://pic4.zhimg.com/v2-0c98fb30a9e589fa164d99c50e6ca711_r.jpg"/>
 
 #### R-CNN
 Rich feature hierarchies for accurate object detection and semantic segmentation  
